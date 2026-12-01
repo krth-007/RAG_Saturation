@@ -1,0 +1,6 @@
+sentence-transformers>=3,<6
+transformers>=4.48,<5
+datasets>=3.2,<5
+torch>=2.2,<3
+sentencepiece>=0.2,<1
+faiss-cpu>=1.9,<2

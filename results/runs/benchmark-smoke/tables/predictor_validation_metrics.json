@@ -1,0 +1,8 @@
+{
+  "mae": 0.0,
+  "rmse": 0.0,
+  "r2": NaN,
+  "stop_precision": 1.0,
+  "stop_recall": 1.0,
+  "stop_f1": 1.0
+}

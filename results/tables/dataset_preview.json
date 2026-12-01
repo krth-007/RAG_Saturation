@@ -1,0 +1,7 @@
+{
+  "split": "validation",
+  "samples": 5,
+  "corpus_documents": 50,
+  "sample_question": "Were Scott Derrickson and Ed Wood of the same nationality?",
+  "sample_answer": "yes"
+}

@@ -1,0 +1,15 @@
+{
+  "data_source": "mock",
+  "train_queries": 2,
+  "eval_queries": 3,
+  "corpus_documents": 20,
+  "candidate_retrieval": true,
+  "retrieval_backend": "tfidf-fallback",
+  "embedding_model": "unused",
+  "generator": "ExtractiveGenerator",
+  "utility_mode": "answer_f1",
+  "max_k": 4,
+  "saturation_threshold": 0.01,
+  "saturation_patience": 2,
+  "paper_baseline_note": "Stop-RAG and TASR are represented locally only by explicitly labelled paper-inspired proxies. The exact official implementations require their released repositories/configurations and, for Stop-RAG, substantial compute. Do not report local proxy results as paper reproductions."
+}

@@ -1,0 +1,3 @@
+retrieval_depth,top_score,mean_score,median_score,min_score,max_score,score_std,score_drop,last_score,redundancy,diversity,query_coverage,new_information_ratio,source_count,avg_doc_length,query_length,query_id,current_k,target_k,target_delta_gain,target_answer_delta_gain,predicted_delta_gain
+1.0,0.8198028802871704,0.8198028802871704,0.8198028802871704,0.8198028802871704,0.8198028802871704,0.0,0.0,0.8198028802871704,0.0,1.0,0.3333333333333333,1.0,1.0,51.0,9.0,e2a3bf2a0bdd11eba7f7acde48001122,1,2,0.0,0.0,0.0
+1.0,0.4433409571647644,0.4433409571647644,0.4433409571647644,0.4433409571647644,0.4433409571647644,0.0,0.0,0.4433409571647644,0.0,1.0,0.75,1.0,1.0,58.0,17.0,0cd3bdea0bde11eba7f7acde48001122,1,2,0.0,0.0,0.0

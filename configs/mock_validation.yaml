@@ -1,0 +1,55 @@
+project:
+  name: rag_retrieval_saturation_mock_validation
+  seed: 42
+
+data:
+  source: mock
+  train_samples: 5
+  eval_samples: 5
+  max_corpus_docs: 100
+  cache_dir: data/cache
+  streaming: false
+  candidate_retrieval: true
+
+retrieval:
+  embedding_model: unused
+  batch_size: 32
+  max_k: 4
+  backend: tfidf
+  use_fallback_tfidf: true
+  require_faiss: false
+
+features:
+  pairwise_limit: 20
+
+utility:
+  mode: answer_f1
+  weight_fact_recall: 0.85
+  weight_similarity: 0.15
+  saturation_threshold: 0.01
+  saturation_patience: 2
+
+predictor:
+  model: xgboost
+  n_estimators: 80
+  max_depth: 3
+  learning_rate: 0.05
+  subsample: 0.9
+  colsample_bytree: 0.9
+
+controller:
+  min_k: 1
+  max_k: 4
+  threshold: 0.01
+  confidence_multiplier: 1.0
+
+llm:
+  backend: extractive
+  model_name: google/flan-t5-small
+  max_input_tokens: 512
+  max_new_tokens: 64
+  temperature: 0.0
+
+evaluation:
+  fixed_k_values: [1, 2, 3]
+  save_predictions: true

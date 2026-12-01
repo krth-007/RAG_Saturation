@@ -1,0 +1,11 @@
+# Core Python 3.11 runtime
+numpy>=1.26,<3
+pandas>=2.2,<3
+scikit-learn>=1.5,<2
+xgboost>=2.1,<4
+pyyaml>=6,<7
+tqdm>=4.66,<5
+python-dotenv>=1,<2
+matplotlib>=3.8,<4
+joblib>=1.4,<2
+streamlit>=1.40,<2

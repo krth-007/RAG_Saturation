@@ -1,0 +1,8 @@
+method,answer_f1,answer_exact_match,selected_k,context_tokens,latency_ms,retrieval_calls,k_star_error,k_star_within_1,quality_per_call
+answer_stability_proxy,0.0,0.0,1.0,54.5,0.09885000326903537,1.0,1.0,1.0,0.0
+fixed_k_2,0.0,0.0,2.0,87.5,0.164250006491784,2.0,0.0,1.0,0.0
+fixed_k_3,0.0,0.0,2.0,87.5,0.12319999950705096,2.0,0.0,1.0,0.0
+fixed_k_5,0.0,0.0,2.0,87.5,0.10499999189050868,2.0,0.0,1.0,0.0
+proposed_marginal_gain,0.0,0.0,1.0,54.5,0.07720000576227903,1.0,1.0,1.0,0.0
+similarity_threshold,0.0,0.0,1.5,82.5,0.09464999311603606,1.5,0.5,1.0,0.0
+value_based_proxy,0.0,0.0,1.0,54.5,0.08539999544154853,1.0,1.0,1.0,0.0
